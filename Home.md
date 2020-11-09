@@ -18,3 +18,10 @@ Filippo Daniotti    204679  filippo.daniotti@studenti.unitn.it
 | 31 October       | Design                       | Product backlog, Mockup |
 | 25 - 30 November | Implementation (1st release) | Back-end aspects                     |
 | 15 December      | Implementation (2nd release) | Front-end aspects                    |
+
+## Sprint #1
+### Sprint goal
+TODO
+### Sprint backlog
+The first sprint backlog google spreadsheet is available at this [link ](https://docs.google.com/spreadsheets/d/17zU9adktai3o01ijxaInEgUw9bpfkN635sQg5Wu9L7M/edit#gid=0)
+
