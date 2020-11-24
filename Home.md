@@ -41,9 +41,9 @@ Filippo Daniotti    204679  filippo.daniotti@studenti.unitn.it   @filippodaniott
 | :--------------: | :--------------------------: | :----------------------------------: |
 |  5 - 12 October  | Group Registration           | Team members name                    |
 | 15 October       | Main idea                    | Short Statement of the idea          | 
-| 31 October       | Design                       | Product backlog, Mockup |
-| 25 - 30 November | Implementation (1st release) | Back-end aspects                     |
-| 15 December      | Implementation (2nd release) | Front-end aspects                    |
+| 31 October       | Design                       | Product backlog, Mockup              |
+| 25 - 30 November | Implementation (1st release) | Sprint #1                            |
+| 15 December      | Implementation (2nd release) | Sprint #2                            |
 
 ## Sprint #1
 
