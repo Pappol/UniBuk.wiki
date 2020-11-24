@@ -61,3 +61,23 @@ Quando tutti i punti della user story sono stati completati ed il prodotto è st
 
 * Il nostro progetto è strutturato in più directories, sicché ognuna di queste contenga una tecnologia differente; quanto alle  best practices per la strutturazione, ci siamo rifatti a questi contenuti: [LINK1 LINK2]. Entrambe le cartelle (app e src) contengono un Dockerfile, che sarà utilizzato da Docker Compose per la creazione del container e la gestione dello stesso (affinché sia runnato e, conseguentemente, bloccato con docker-compose up e docker-compose down). Abbiamo deciso di tener separate le varie tecnologie per questioni di costi e performance. Abbiamo fatto il deploy del frontend (in React) su github actions [LINK TODO: da trovare] viste le performance in confronto degli altri servizi, mentre abbiamo fatto il deploy della parte di backend (in NodeJS) su Heroku, come da consegna.
 
+## Architettura
+* Abbiamo preferito utilizzare React al posto dei framework Vue e Angular data la gestione degli stati e la conseguente prevedibilità del codice, oltre che agilità in sede di debugging.
+* Abbiamo utilizzato la tecnica di continuous deployment andando a fare il deploy dei vari container nel caso in cui tutti i test passassero.
+* Abbiamo create i file .gitignore e .dockerignore in modo che il nostro sistema di versioning non vada a inserire all'interno della nostra repository i file non voluti (come il contenuto della cartella node_modules).
+
+## Strategia di branching
+
+La nostra strategia di branching è stability and feature based, ovverto abbiamo deciso di dare nomi ai branch a seconda delle feature e della stabilità del codice. Come regola regeneralee abbiamo voluto dare dei nomi spcifici che andassero a descrivere la stabilità in un certo branch, oppure la discrizione di una certa feature, non abbiamo creato dei branch che andavano a descrivere dei fix, unit testing o feature poco importanti dato che abbiamo voluto rendere i nomi dei branch self-explanatory, ovvero che sia leggibile da tutti la lista di branch senza andarsi a leggere il significato di quel branch nella documentazione.
+
+Abbiamo innanzitutto separato il branch di production (master) e il branch in cui siamo andati a sviluppare le nuove feature (develop). Abbiamo fatto questa suddivisione nell'ottica di avere avere in master solamente una versione del nostro prodotto funzionante e stabile fruibile da tutti, ed avere una versione instabile in cui è possibile aggiungere feature che possono potenzialmente rendere il prodotto instabile.
+Nel branch develop abbiamo creato 2 branch contenenti codice per il backend e il frontend. Abbiamo adottato questa suddivisione nel primo sprint dato che abbiamo implementato separatamente il backend e il frontend, andando ad unirli solamente una volta implementate tutte le funzioni. Più in dettaglio:
+* api in cui siamo andati ad implementare le api nel backend in NodeJS
+* frontend in cui abbiamo implementato il frontend in React
+Oltre a questi 2 branch abbiamo suddiviso ulteriormente in branch che contengono feature specifiche. Abbiamo deciso di nominarli secondo la naming convention "feature-speficfeature" [LINK]. Più in particolare i branch sono:
+* api-users che contengono le api relative alla gestione degli utenti come login, signup e cancellazione account
+* api-resources che contengonole api relative alla gestione dei libri e delle risorse come aggiunta, aggiornamento e cancellazione di una risorsa
+* frontend-users che contengono commit relativi ai component implementati in React relativi agli utenti come login, signup e cancellazione account
+* frontend-resources che contengono commit relativi ai component per la gestione dei libri e delle risorse
+Non abbiamo create un branch release (dividendolo da develop) dato che tutti gli sviluppatori si sono concentrati nella release, e non ci sarebbero stati commit contemporaneamente in release e in develop, rendendo appunto quel branch inutile.
+
