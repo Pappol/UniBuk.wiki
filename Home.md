@@ -6,7 +6,7 @@ Questo progetto è una web application che stiamo sviluppando per il corso "Inge
 > We need to develop an online service for e-commerce that will allow University students to sell, buy and search for used books, notes and resources. We want to deliver a web	version of this service and a client application.
 
 ## Links
-- Link to apiariy [go](https://app.apiary.io/group101/editor)
+- Link to Apiariy [go](https://app.apiary.io/group101/editor)
 - Link to Heroku [go](https://unibuk.herokuapp.com/)
 
 ## Variazioni rispetto alla milestone #1
