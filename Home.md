@@ -50,7 +50,7 @@ Filippo Daniotti    204679  filippo.daniotti@studenti.unitn.it   @filippodaniott
 ### Sprint goal
 Il nostro obiettivo per questo sprint era principalmente prendere confidenza con le tecnologie da impiegare mediante l’implementazione delle funzionalità core del servizio. In particolare ci siamo prefissati di terminare lo sprint con un MVP che permettesse di inserire la gestione basilare degli utenti e dell’autenticazione, oltre che la visualizzazione delle varie risorse del servizio.
 ### Sprint backlog
-The first sprint backlog google spreadsheet is available at this [link to Google sheets](http://google.com)
+The first sprint backlog google spreadsheet is available at this [link to Google sheets](https://docs.google.com/spreadsheets/d/1FdjwFWMSTsr-Jd67pO4KDM2L1Rir6ZWr/edit#gid=531505628)
 
 ## Definizione di DONE
 Quando tutti i punti della user story sono stati completati ed il prodotto è stato testato per quella sezione. I membri che hanno partecipato in quella user story devono revisionare il codice e controllare che sia stato implementato nel modo inteso da loro.
