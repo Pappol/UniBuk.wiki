@@ -57,10 +57,6 @@ Abbiamo pensato anche alla sicurezza dei dati relativi all'utente e siamo andati
 Fintantoché ci troviamo in development environment, le credenziali di accesso al database MongoDB Atlas sono conservate in un file nodemon.json, in modo da poterle referenziare come variabili d’ambiente dichiarate esplicitamente in un file. Il database di development in questione non ha all'interno alcun dato sensibile e l'acesso da persone non autorizzate non comporterebbe problemi.
 Le credenziali di accesso al database in production sono invece passate come variabili d'ambiene e sono state specificate per quella macchina in particolare.
 
-## Resource diagram
-[[https://github.com/Pappol/UniBuk/blob/master/resource-diagram.png]]
-
-
 ## Mockup UI
 Come strumento per realizzare il mockup abbiamo scelto Figma, in modo da facilitare la collaborazione da remoto. Il progetto è disponibile, sempre aggiornato,  a questo link: https://www.figma.com/file/xhdmM3btgecZYUBP0xJzaj/Untitled?node-id=0%3A1
 Per le foto degli utenti abbiamo utilizzato il sito https://thispersondoesnotexist.com/, che sfrutta un AI per creare volti di individui che non esistono realmente.
