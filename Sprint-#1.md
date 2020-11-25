@@ -3,7 +3,7 @@ Il nostro obiettivo per questo sprint era principalmente prendere confidenza con
 
 ## Sprint Planning
 ### Sprint backlog
-The first sprint backlog google spreadsheet is available at this [link to Google sheets](https://docs.google.com/spreadsheets/d/1FdjwFWMSTsr-Jd67pO4KDM2L1Rir6ZWr/edit#gid=531505628)
+The first sprint backlog google spreadsheet is available at this [link to Google sheets](https://drive.google.com/drive/folders/1tFRNYrzsSe88g_QydGvigGaCU0ZWVac3)
 
 ### Project Board
 The project board is available at this [link](https://github.com/Pappol/UniBuk/projects/1)
