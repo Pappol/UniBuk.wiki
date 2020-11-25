@@ -9,6 +9,8 @@ This is going to be a web application we will develop as both project and exam f
 - Link to apiariy [go](https://app.apiary.io/group101/editor)
 - Link to Heroku [go](https://unibuk.herokuapp.com/)
 
+## Variazioni rispetto alla milestone #1
+
 ## Architettura
 * Abbiamo preferito utilizzare React al posto dei framework Vue e Angular data la gestione degli stati e la conseguente prevedibilità del codice, oltre che agilità in sede di debugging.
 * Abbiamo utilizzato la tecnica di continuous deployment andando a fare il deploy dei vari container nel caso in cui tutti i test passassero.
