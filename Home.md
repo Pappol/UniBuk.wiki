@@ -58,5 +58,5 @@ Fintantoché ci troviamo in development environment, le credenziali di accesso a
 Le credenziali di accesso al database in production sono invece passate come variabili d'ambiene e sono state specificate per quella macchina in particolare.
 
 ## Mockup UI
-Come strumento per realizzare il mockup abbiamo scelto Figma, in modo da facilitare la collaborazione da remoto. Il progetto è disponibile, sempre aggiornato,  a questo link: (figma)[https://www.figma.com/file/xhdmM3btgecZYUBP0xJzaj/Untitled?node-id=0%3A1]
-Per le foto degli utenti abbiamo utilizzato il sito (thispersondoesnotexist)[https://thispersondoesnotexist.com/] , che sfrutta un AI per creare volti di individui che non esistono realmente.
+Come strumento per realizzare il mockup abbiamo scelto Figma, in modo da facilitare la collaborazione da remoto. Il progetto è disponibile, sempre aggiornato,  a questo link: [figma](https://www.figma.com/file/xhdmM3btgecZYUBP0xJzaj/Untitled?node-id=0%3A1)
+Per le foto degli utenti abbiamo utilizzato il sito [thispersondoesnotexist.](https://thispersondoesnotexist.com/) , che sfrutta un AI per creare volti di individui che non esistono realmente.
