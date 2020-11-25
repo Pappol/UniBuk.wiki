@@ -57,9 +57,11 @@ Quando tutti i punti della user story sono stati completati ed il prodotto è st
 
 ## Organizzazione della repository
 
-* La lista delle nostre cartelle sono:> app: in questa directory si trova tutto il frontend dell’applicazione, sviluppato utilizzando il framework ReactJS;> src: qui invece si trova la business logic del backend, in NodeJS
+La lista delle nostre cartelle sono:
+- app: in questa directory si trova tutto il frontend dell’applicazione, sviluppato utilizzando il framework ReactJS;
+- src: qui invece si trova la business logic del backend, in NodeJS
 
-* Il nostro progetto è strutturato in più directories, sicché ognuna di queste contenga una tecnologia differente; quanto alle  best practices per la strutturazione, ci siamo rifatti a questi contenuti: [LINK](https://stackoverflow.com/a/5193206/7924557) . Entrambe le cartelle (app e src) contengono un Dockerfile, che sarà utilizzato da Docker Compose per la creazione del container e la gestione dello stesso (affinché sia runnato e, conseguentemente, bloccato con docker-compose up e docker-compose down). Abbiamo deciso di tener separate le varie tecnologie per questioni di costi e performance. Abbiamo fatto il deploy del frontend (in React) su github actions [LINK TODO: da trovare] viste le performance in confronto degli altri servizi, mentre abbiamo fatto il deploy della parte di backend (in NodeJS) su Heroku, come da consegna.
+Il nostro progetto è strutturato in più directories, sicché ognuna di queste contenga una tecnologia differente; quanto alle  best practices per la strutturazione, ci siamo rifatti a questi contenuti: [LINK](https://stackoverflow.com/a/5193206/7924557) . Entrambe le cartelle (app e src) contengono un Dockerfile, che sarà utilizzato da Docker Compose per la creazione del container e la gestione dello stesso (affinché sia runnato e, conseguentemente, bloccato con docker-compose up e docker-compose down). Abbiamo deciso di tener separate le varie tecnologie per questioni di costi e performance. Abbiamo fatto il deploy del frontend (in React) su github actions [LINK TODO: da trovare] viste le performance in confronto degli altri servizi, mentre abbiamo fatto il deploy della parte di backend (in NodeJS) su Heroku, come da consegna.
 
 ## Architettura
 * Abbiamo preferito utilizzare React al posto dei framework Vue e Angular data la gestione degli stati e la conseguente prevedibilità del codice, oltre che agilità in sede di debugging.
