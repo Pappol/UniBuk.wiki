@@ -29,7 +29,7 @@ Abbiamo innanzitutto separato il branch di production (master) e il branch in cu
 Nel branch develop abbiamo creato 2 branch contenenti codice per il backend e il frontend. Abbiamo adottato questa suddivisione nel primo sprint dato che abbiamo implementato separatamente il backend e il frontend, andando ad unirli solamente una volta implementate tutte le funzioni. Più in dettaglio:
 * api in cui siamo andati ad implementare le api nel backend in NodeJS
 * frontend in cui abbiamo implementato il frontend in React
-Oltre a questi 2 branch abbiamo suddiviso ulteriormente in branch che contengono feature specifiche. Abbiamo deciso di nominarli secondo la naming convention "feature-speficfeature" [LINK](https://stackoverflow.com/a/6065944/7924557) . Più in particolare i branch sono:
+Oltre a questi 2 branch abbiamo suddiviso ulteriormente in branch che contengono feature specifiche. Abbiamo deciso di nominarli secondo la naming convention "feature-specification" [LINK](https://stackoverflow.com/a/6065944/7924557). Più in particolare i branch sono:
 * api-users che contengono le api relative alla gestione degli utenti come login, signup e cancellazione account
 * api-resources che contengonole api relative alla gestione dei libri e delle risorse come aggiunta, aggiornamento e cancellazione di una risorsa
 * frontend-users che contengono commit relativi ai component implementati in React relativi agli utenti come login, signup e cancellazione account
@@ -44,7 +44,7 @@ Quando tutti i punti della user story sono stati completati ed il prodotto è st
 Il nostro progetto è strutturato in più directories, sicché ognuna di queste contenga una tecnologia differente; quanto alle  best practices per la strutturazione, ci siamo rifatti a questi contenuti: [LINK](https://stackoverflow.com/a/5193206/7924557) . Entrambe le cartelle (app e src) contengono un Dockerfile, che sarà utilizzato da Docker Compose per la creazione del container e la gestione dello stesso (affinché sia runnato e, conseguentemente, bloccato con docker-compose up e docker-compose down). Abbiamo deciso di tener separate le varie tecnologie per questioni di costi e performance. Abbiamo fatto il deploy del frontend (in React) su github actions viste le performance in confronto degli altri servizi, mentre abbiamo fatto il deploy della parte di backend (in NodeJS) su Heroku, come da consegna.
 
 ## Committing strategy
-Abbiamo voluto evitare di creare commit inutili come commit relativi a Work In Progress (WIP) che renderebbero la history della repository difficile da leggere, e per ogni commit che abbiamo creato abbiamo deciso che il la compilazione del progetto sarebbe dovuta andare a buon fine, in modo che sia possibile fare il checkout in qualsiasi commit e far partire la specifica versione.
+Abbiamo voluto evitare di creare commit inutili come commit relativi a Work In Progress (WIP) che renderebbero la history della repository difficile da leggere, e per ogni commit che abbiamo creato abbiamo deciso che la compilazione del progetto sarebbe dovuta andare a buon fine, in modo che sia possibile fare il checkout in qualsiasi commit e far partire la specifica versione.
 I messaggi sono stati limitati a 50 caratteri secondo le good practices di git-gsm. Abbiamo talvolta fatto il rebase dei commit per unire il contenuto di commit multipli in uno solo nel caso in cui non sia stato fatto il push nella repository. Questo si può notare in alcuni commit che hanno all'interno 2 o più messaggi
 
 ## Security
@@ -54,8 +54,8 @@ Rootless mode allows running the Docker daemon and containers as a non-root user
 
 Abbiamo pensato anche alla sicurezza dei dati relativi all'utente e siamo andati a cifrare le password utilizzando hashing e salting. Più in particolare nel metodo POST che supervisiona la creazione di un’istanza di utente e la sua conservazione nel db, la password inserita viene fatta passare per una funzione di hash, in modo che non venga vista in chiaro nel db; inoltre, per evitare falle di sicurezza dovute dall’eventuale presenza di passwords in rainbow tables, abbiamo fatto in modo di inserire un salt nella procedura di hashing. Per effettuare entrambe queste operazioni abbiamo utilizzato la libreria bcrypt.js [LINK](https://www.npmjs.com/package/bcrypt) di Node.
 
-Fintantoché ci troviamo in development environment, le credenziali di accesso al database MongoDB Atlas sono conservate in un file nodemon.json, in modo da poterle referenziare come variabili d’ambiente dichiarate esplicitamente in un file. Il database di development in questione non ha all'interno alcun dato sensibile e l'acesso da persone non autorizzate non comporterebbe problemi.
-Le credenziali di accesso al database in production sono invece passate come variabili d'ambiene e sono state specificate per quella macchina in particolare.
+Fintantoché ci troviamo in development environment, le credenziali di accesso al database MongoDB Atlas sono conservate in un file nodemon.json, in modo da poterle referenziare come variabili d’ambiente dichiarate esplicitamente in un file. Il database di development in questione non ha all'interno alcun dato sensibile e l'accesso da persone non autorizzate non comporterebbe problemi.
+Le credenziali di accesso al database in production sono invece passate come variabili d'ambiente e sono state specificate per quella macchina in particolare.
 
 ## Mockup UI
 Come strumento per realizzare il mockup abbiamo scelto Figma, in modo da facilitare la collaborazione da remoto. Il progetto è disponibile, sempre aggiornato,  a questo link: [figma](https://www.figma.com/file/xhdmM3btgecZYUBP0xJzaj/Untitled?node-id=0%3A1)
