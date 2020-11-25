@@ -10,6 +10,7 @@ This is going to be a web application we will develop as both project and exam f
 - Link to Heroku [go](https://unibuk.herokuapp.com/)
 
 ## Variazioni rispetto alla milestone #1
+Non ci sono stati cambiamenti per quanto riguarda la descrizione delle user story ma l’unico cambiamento che è stato effettuato è quello della stima delle ore di lavoro che dopo il primo scrum meeting si sono rivelate molto basse
 
 ## Architettura
 * Abbiamo preferito utilizzare React al posto dei framework Vue e Angular data la gestione degli stati e la conseguente prevedibilità del codice, oltre che agilità in sede di debugging.
