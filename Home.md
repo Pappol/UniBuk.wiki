@@ -39,8 +39,14 @@ Quando tutti i punti della user story sono stati completati ed il prodotto è st
 Il nostro progetto è strutturato in più directories, sicché ognuna di queste contenga una tecnologia differente; quanto alle  best practices per la strutturazione, ci siamo rifatti a questi contenuti: [LINK](https://stackoverflow.com/a/5193206/7924557) . Entrambe le cartelle (app e src) contengono un Dockerfile, che sarà utilizzato da Docker Compose per la creazione del container e la gestione dello stesso (affinché sia runnato e, conseguentemente, bloccato con docker-compose up e docker-compose down). Abbiamo deciso di tener separate le varie tecnologie per questioni di costi e performance. Abbiamo fatto il deploy del frontend (in React) su github actions viste le performance in confronto degli altri servizi, mentre abbiamo fatto il deploy della parte di backend (in NodeJS) su Heroku, come da consegna.
 
 ## Committing strategy
-Abbiamo voluto evitare di creare commit inutili come commit relativi a Work In Progress (WIP) che renderebbero la history della repository difficile da leggere, e per ogni commit che abbiamo creato abbiamo deciso che la compilazione del progetto sarebbe dovuta andare a buon fine, in modo che sia possibile fare il checkout in qualsiasi commit e far partire la specifica versione.
-I messaggi sono stati limitati a 50 caratteri secondo le good practices di git-gsm. Abbiamo talvolta fatto il rebase dei commit per unire il contenuto di commit multipli in uno solo nel caso in cui non sia stato fatto il push nella repository. Questo si può notare in alcuni commit che hanno all'interno 2 o più messaggi
+Abbiamo voluto evitare di creare commit inutili come commit relativi a Work In Progress (WIP) che renderebbero la history della repository difficile da leggere, e per ogni commit che abbiamo creato abbiamo deciso che il la compilazione del progetto sarebbe dovuta andare a buon fine, in modo che sia possibile fare il checkout in qualsiasi commit e far partire la specifica versione.
+I messaggi sono stati limitati a 50 caratteri secondo le good practices di git-gsm [LINK](https://git-scm.com/docs/git-commit#_discussion). Abbiamo talvolta fatto il rebase dei commit per unire il contenuto di commit multipli in uno per fare in modo che non ci siano 2 commit molto simili che andrebbero ad allugare inutilmente la history [EXAMPLE](https://github.com/Pappol/UniBuk/commit/67bc41f73871923c6a056e29c82c77dced5c4492)
+
+I messaggi dei commit di git sono stati pensati per essere leggibili e sono fatti in modo che immediatamente riconoscibile quando è stato fatto cosa. I messaggi hanno all'inizio un emoji, coerentemente a delle convenzioni semantiche da noi stabilite:
+- 📝 :memo: qualcosa di nuovo è stato aggiunto
+- 👀 :eyes: è stata fatta una revisione/miglioria di un contenuto già presente
+- 🔨 :hammer: sono stati modificati degli aspetti tecnici
+- 🌵 :cactus: qualche pignolo ha voluto rifinire qualcosa
 
 ## Security
 Abbiamo pensato a molti aspetti di sicurezza del prodotto dato che in questi giorni. 
