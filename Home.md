@@ -43,10 +43,10 @@ Abbiamo voluto evitare di creare commit inutili come commit relativi a Work In P
 I messaggi sono stati limitati a 50 caratteri secondo le good practices di git-gsm [LINK](https://git-scm.com/docs/git-commit#_discussion). Abbiamo talvolta fatto il rebase dei commit per unire il contenuto di commit multipli in uno per fare in modo che non ci siano 2 commit molto simili che andrebbero ad allugare inutilmente la history [EXAMPLE](https://github.com/Pappol/UniBuk/commit/67bc41f73871923c6a056e29c82c77dced5c4492)
 
 I messaggi dei commit di git sono stati pensati per essere leggibili e sono fatti in modo che immediatamente riconoscibile quando è stato fatto cosa. I messaggi hanno all'inizio un emoji, coerentemente a delle convenzioni semantiche da noi stabilite:
-- 📝 :memo: qualcosa di nuovo è stato aggiunto
-- 👀 :eyes: è stata fatta una revisione/miglioria di un contenuto già presente
-- 🔨 :hammer: sono stati modificati degli aspetti tecnici
-- 🌵 :cactus: qualche pignolo ha voluto rifinire qualcosa
+- 📝 qualcosa di nuovo è stato aggiunto
+- 👀 è stata fatta una revisione/miglioria di un contenuto già presente
+- 🔨 sono stati modificati degli aspetti tecnici
+- 🌵 qualche pignolo ha voluto rifinire qualcosa
 
 ## Security
 Abbiamo pensato a molti aspetti di sicurezza del prodotto dato che in questi giorni. 
