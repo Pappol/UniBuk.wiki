@@ -8,7 +8,7 @@ The first sprint backlog google spreadsheet is available at this [link to Google
 ### Project Board
 The project board is available at this [link](https://github.com/Pappol/UniBuk/projects/1)
 
-# Problemi branching strategy
+## Problemi branching strategy
 Durante il corso dello sprint ci siamo accorti di aver create alcuni branch che sono successivamente risultati inutili, uno in particolare è stato quello di deploy in cui abbiamo inserito feature di continuous deployment del frontend e del backend. Ci siamo accorti che non c'era alcuna necessità di creare un branch separato per l'implementazione di questa feature, quindi dopo aver fatto il merge nel branch develop siamo andati a cancellare quello specifico branch per evitare di creare confusione (seguendo sempre la self-explanatory naming convension discussa sopra). 
 Altro problema relativo alla branch strategy riguarda sempre l'implementazione del Continuous Deployment, in cui il workflow react-deploy va a fare il build del frontend e a mettere i file generati nel branch gh-pages. Ci siamo accorti che questo branch è stato appunto inutile e lo abbiamo eliminato dato che abbiamo fatto il deploy sia del frontend che del backend su Heroku.
 
@@ -48,7 +48,7 @@ I link alla demo su Heroku sono stati forniti in cima alla pagina.
 Si può testare l'applicazione per esempio in /resources.
 Bisogna aspettare che carichi sia il frontend che il backend. Una volta caricato la pagina (frontend) bisogna aspettare altri 30 secondi che il backend parta, una volta passati 30 secondi ricaricare la pagina /resources.
 
-## How to demo
+### How to demo
 Requirements to demo offline:
 * Docker Engine ( >= 19.03 ) per creare immagini con all'interno il codice che poi verranno lanciate in container
 * Docker Compose ( versione >= 1.27 ) per orchestrare i container Docker specificando environment variables per il testing
