@@ -6,10 +6,10 @@
 
 ## Our team
 ``` plaintext
-Riccardo Parola     202343  riccardo.parola@studenti.unitn.it    @Pappol
-Riccardo Peron      202369  riccardo.peron@studenti.unitn.it     @RiccardoPeron
-Marco Di Francesco  202351  marco.difrancesco@studenti.unitn.it  @MarcoDiFrancesco
-Filippo Daniotti    204679  filippo.daniotti@studenti.unitn.it   @filippodaniotti
+Riccardo Parola     202343   @Pappol
+Riccardo Peron      202369   @RiccardoPeron
+Marco Di Francesco  202351   @MarcoDiFrancesco
+Filippo Daniotti    204679   @filippodaniotti
 ```
 
 ## Project timeline
