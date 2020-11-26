@@ -5,12 +5,11 @@
 - 🌵 `:cactus:` Some fine details have been appointed
 
 ## Our team
-``` plaintext
-Riccardo Parola     202343   @Pappol
+Riccardo Parola
+[[Linkedin Icon](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 Riccardo Peron      202369   @RiccardoPeron
 Marco Di Francesco  202351   @MarcoDiFrancesco
 Filippo Daniotti    204679   @filippodaniotti
-```
 
 ## Project timeline
 | Date             | Milestone                    | What to deliver                      |
