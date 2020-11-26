@@ -7,29 +7,7 @@
 ## Our team
 Filippo Daniotti | Marco Di Francesco | Riccardo Parola | Riccardo Peron
 :---:|:---:|:---:|:---:
-:1234: A good person <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :microscope: Attending CS studies <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :computer: Currently majoring in a BD in CS <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :man_dancing: Another good person <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399)
-
-![Profile image](https://avatars.githubusercontent.com/u/6239399)
-
-
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-### Riccardo Parola
-![Profile image](https://avatars.githubusercontent.com/u/6239399)<br /><br />
-
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-### Riccardo Peron
-![Profile image](https://avatars.githubusercontent.com/u/6239399)
-
-
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+:1234: A good person <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :microscope: Attending CS studies <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :computer: Majoring a BD in CS <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399) | :man_dancing: Another good person <br> <br> [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) <br> ![Profile image](https://avatars.githubusercontent.com/u/6239399)
 
 ## Project timeline
 | Date             | Milestone                    | What to deliver                      |
