@@ -2,13 +2,21 @@
 ## Laurea Triennale in Informatica, DISI, University of Trento
 Questo progetto è una web application che stiamo sviluppando per il corso "Ingegneria del Software 2"
 
+## Project timeline
+| Date             | Milestone                    | What to deliver                      |
+| :--------------: | :--------------------------: | :----------------------------------: |
+|  5 - 12 October  | Group Registration           | Team members name                    |
+| 15 October       | Main idea                    | Short Statement of the idea          | 
+| 31 October       | Design                       | Product backlog, Mockup              |
+| 25 - 30 November | Implementation (1st release) | Sprint #1                            |
+| 15 December      | Implementation (2nd release) | Sprint #2                            |
+
 ## Statement of our main project idea
 > We need to develop an online service for e-commerce that will allow University students to sell, buy and search for used books, notes and resources. We want to deliver a web	version of this service and a client application.
 
 ## Links
 - Link to Apiariy [go](https://app.apiary.io/group101/editor)
 - Link to Heroku [go](https://unibuk.herokuapp.com/)
-
 
 ## How to demo
 Requirements to demo offline:
