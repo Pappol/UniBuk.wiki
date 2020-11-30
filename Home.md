@@ -9,6 +9,18 @@ Questo progetto è una web application che stiamo sviluppando per il corso "Inge
 - Link to Apiariy [go](https://app.apiary.io/group101/editor)
 - Link to Heroku [go](https://unibuk.herokuapp.com/)
 
+
+## How to demo
+Requirements to demo offline:
+* **Docker Engine** ( >= 19.03 ) per creare immagini con all'interno il codice che poi verranno lanciate in container
+* **Docker Compose** ( versione >= 1.27 ) per orchestrare i container Docker specificando environment variables per il testing
+
+**How to build**: una volta dentro la root directory del progetto bisogna fare il build delle immagini docker utilizzando il seguente comando:
+docker-compose build
+Successivamente lanciare i container con il seguente comando:
+docker-compose up
+Cercare nel browser l'indirizzo specificato dal log.
+
 ## Variazioni rispetto alla milestone #1
 Non ci sono stati cambiamenti per quanto riguarda la descrizione delle user story ma l’unico cambiamento che è stato effettuato è quello della stima delle ore di lavoro che dopo il primo scrum meeting si sono rivelate molto basse
 
