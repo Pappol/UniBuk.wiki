@@ -51,16 +51,6 @@ I link alla demo su Heroku sono stati forniti in cima alla pagina.
 Si può testare l'applicazione per esempio in /resources.
 Bisogna aspettare che carichi sia il frontend che il backend. Una volta caricato la pagina (frontend) bisogna aspettare altri 30 secondi che il backend parta, una volta passati 30 secondi ricaricare la pagina /resources.
 
-### How to demo
-Requirements to demo offline:
-* Docker Engine ( >= 19.03 ) per creare immagini con all'interno il codice che poi verranno lanciate in container
-* Docker Compose ( versione >= 1.27 ) per orchestrare i container Docker specificando environment variables per il testing
-How to build: una volta dentro la root directory del progetto bisogna fare il build delle immagini docker utilizzando il seguente comando:
-docker-compose build
-Successivamente lanciare i container con il seguente comando:
-docker-compose up
-Cercare nel browser l'indirizzo specificato dal log.
-
 ## Sprint retrospective
 Una prima osservazione su cui tutto il gruppo concorda è che il nostro esperimento di aggiornare lo sprint backlog ogni tre giorni non ha portato i risultati che speravamo: la maggiore flessibilità è stata irrisoria rispetto alle maggiori difficoltà di gestione del tempo rimanente; inoltre, le variazioni degli estimates nelle burndown charts risulta poco indicativa del lavoro effettivamente svolto. Per tutti questi motivi, abbiamo stabilito che nel prossimo sprint ci atterremo a un’applicazione più rigorosa di scrum e tracceremo l’evoluzione degli estimates non più una volta ogni tre giorni, ma una volta al giorno.
 
