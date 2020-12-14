@@ -82,13 +82,13 @@ Se non si dispone di docker è comunque possibile avviare l’app in development
 * si preparino due terminali aperti e posizioniamoci nella root directory del progetto in entrambi
 * backend:
     * si prenda il primo e ci si sposti nella cartella backend (`cd backend`)
-* si installino le dipendenze con `npm install`
-* si lanci il server di backend in development environment con `npm run dev`
+    * si installino le dipendenze con `npm install`
+    * si lanci il server di backend in development environment con `npm run dev`
 * frontend:
-* adesso si vada sul secondo terminale e ci si sposti nella directory app (`cd app`)
-* si installino le dipendenze con `npm install`
-* si lanci il dummy server che gestisce il frontend con `npm start`
-* dovrebbe aprirsi automaticamente una tab del browser con l’applicazione; se questo non succede, l’applicazione di base runna in `localhost:3000/`
+    * adesso si vada sul secondo terminale e ci si sposti nella directory app (`cd app`)
+    * si installino le dipendenze con `npm install`    
+    * si lanci il dummy server che gestisce il frontend con `npm start`
+    * dovrebbe aprirsi automaticamente una tab del browser con l’applicazione; se questo non succede, l’applicazione di base runna in `localhost:3000/`
 * per lanciare il batch dei test che abbiamo eseguito, si vada in backend e si lanci `npm test`
 
 
