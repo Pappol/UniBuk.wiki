@@ -51,7 +51,7 @@ L’applicazione è disponibile sulla piattaforma Heroku cliccando sul link forn
 
 È importante specificare che non la consideriamo ancora come una versione definitiva del processo di sviluppo: come già detto, abbiamo sfortunatamente mancato di sviluppare una delle user stories che avevamo inizialmente pensato, e in generale crediamo che il servizio abbiamo un ampio margine di miglioramento quanto a esperienza d’uso.
 
-###Funzionalità permesse
+### Funzionalità permesse
 Nonostante quanto detto sopra, è comunque possibile accedere e testare l’applicazione. Ecco una breve lista di azioni concesse.
 
 Utente anonimo:
