@@ -40,17 +40,13 @@ Per quanto riguarda i test white box, questi sono stati scritti in ottica di que
 Il foglio di calcolo contenente i test cases è disponibile a [questo link](https://docs.google.com/spreadsheets/d/1CxF83CzOBNEM9Ys7kumlXBnd-onojzcZ8FbrxoXrynA)
 
 ## Product backlog refinement (backlog grooming)
-### Product backlog
-* Abbiamo mantenuto gli id uguali al report precedente, ma e abbiamo ordinate per grandezza mettendo all'inizio quelle più grosse (considerate come epics) e alla fine quelle più piccole (che impiegano meno tempo).
-* La maggior parte delle user stories hanno impiegato da 1 a 3 giorni, mentre alcune (le epics) hanno dato le fondamenta al progetto e di conseguenza hanno impiegato più tempo.
-* La nostra strategia utilizzata per il product backlog è stata di strutturare in 5 user story più grandi (considerate come epics) e 6 user story più piccole
+Parlando del product backlog, la modifica più evidente risulta essere la nuova colonna che abbiamo inserito a sinistra della tabella. Questa serve per raggruppare le varie user stories in cluster, secondo i criteri e per i motivi che abbiamo già illustrato qui sopra quando abbiamo parlato della strategia di branching che abbiamo deciso di mettere alla prova in questo sprint.
 
-### Refinement
-Ci siamo premurati di rimodulare le stime pensate inizialmente nella prima milestone, a nostro giudizio fin troppo conservative. 
+Inoltre, al pari di quanto già avevamo fatto durante la prima iterazione, abbiamo subito provveduto a fornire delle stime più realistiche per le varie user stories, dal momento che queste rimaste dal primo sprint erano ancora contrassegnate da quelle fin troppo conservative e naïve che avevamo assegnato in sede della prima compilazione del product backlog. Per fare questa seconda stima, inoltre, abbiamo fatto tesoro dell’esperienza accumulata, e abbiamo speso ben più tempo per stendere delle stime affidabili.
 
-La più grande variazione che siamo stati costretti a fare rispetto allo sprint planning iniziale è stato l’aumento del tempo stimato per la realizzazione della UI, che risulta molto evidente anche solo guardando le varie burndown charts. La motivazione è da individuarsi nella curva di apprendimento della libreria ReactJS utilizzata per il frontend; prendere confidenza con questa tecnologia, infatti, si è rivelato essere molto più dispendioso del previsto in termini di tempo.
+Il risultato si vede bene soprattutto per quanto concerne lo sviluppo del frontend. A differenza della prima iterazione, durante la quale l’apprendimento del framework ReactJS ha rallentato di molto i tempi di sviluppo e ci ha visti costretti ad aumentare le stime fatte inizialmente dei tempi di sviluppo UI, non abbiamo avuto sorprese notevoli in termini di stime residue. Si nota infatti dallo sprint backlog: non ci sono user story (o suddivisioni di user story) da cui si possa evincere un notevole divario rispetto ai tempi stimati. 
 
-Inoltre, questo ci ha trattenuti dall’apporre ulteriori raffinamenti allo sprint plan: inizialmente, a fronte di una fase iniziale di progettazione DB e progettazione API piuttosto snella, ci siamo interrogati sulla possibilità di inserire altre user stories al piano, dietro il timore di essere stati troppo conservativi nella quantità di user stories da implementare in questo sprint. Fortunatamente abbiamo scelto di prendere tempo e, per i motivi di cui abbiamo parlato prima, abbiamo abbandonato l’idea e ci siamo concentrati sul perfezionamento delle funzionalità previste.
+Questo non significa che durante lo sprint non si siano verificati imprevisti. È capitato numerose volte che ci vedessimo costretti a (o comunque fortemente agevolati dal) tornare a lavorare ai primi modelli e ai primi metodi REST implementati. Questi ultimi, infatti, durante la prima iterazione erano stati scritti in un periodo in cui ancora eravamo nella fase di apprendimento della tecnologia NodeJS e del database MongoDB, per cui sono risultati fin troppo acerbi e poco efficaci nel sostenere lo sviluppo delle funzionalità cui abbiamo lavorato in questo secondo sprint.
 
 ## Sprint Demo #1
 
