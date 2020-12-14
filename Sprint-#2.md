@@ -44,11 +44,53 @@ Il risultato si vede bene soprattutto per quanto concerne lo sviluppo del fronte
 
 Questo non significa che durante lo sprint non si siano verificati imprevisti. È capitato numerose volte che ci vedessimo costretti a (o comunque fortemente agevolati dal) tornare a lavorare ai primi modelli e ai primi metodi REST implementati. Questi ultimi, infatti, durante la prima iterazione erano stati scritti in un periodo in cui ancora eravamo nella fase di apprendimento della tecnologia NodeJS e del database MongoDB, per cui sono risultati fin troppo acerbi e poco efficaci nel sostenere lo sviluppo delle funzionalità cui abbiamo lavorato in questo secondo sprint.
 
-## Sprint Demo #1
+infine, è doveroso far notare che non siamo riusciti a completare tutte le funzionalità previste: a causa di quanto detto giusto sopra, ci siamo visto costretti a malincuore a rinunciare allo sviluppo di una user story, dal momento che avrebbe richiesto un lavoro molto pesante sulla progettazione del database e, conseguentemente, un grande lavoro di modifica ai metodi REST già implementati.
 
-I link alla demo su Heroku sono stati forniti in cima alla pagina.
-Si può testare l'applicazione per esempio in /resources.
-Bisogna aspettare che carichi sia il frontend che il backend. Una volta caricato la pagina (frontend) bisogna aspettare altri 30 secondi che il backend parta, una volta passati 30 secondi ricaricare la pagina /resources.
+## Sprint Demo #2
+L’applicazione è disponibile sulla piattaforma Heroku cliccando sul link fornito in cima alla pagina, o sulla sezione README della repository, o anche sulla wiki.
+
+È importante specificare che non la consideriamo ancora come una versione definitiva del processo di sviluppo: come già detto, abbiamo sfortunatamente mancato di sviluppare una delle user stories che avevamo inizialmente pensato, e in generale crediamo che il servizio abbiamo un ampio margine di miglioramento quanto a esperienza d’uso.
+
+###Funzionalità permesse
+Nonostante quanto detto sopra, è comunque possibile accedere e testare l’applicazione. Ecco una breve lista di azioni concesse.
+
+Utente anonimo:
+* nella homepage è possibile cercare altri utenti oppure cercare delle risorse (libri o contenuti)
+* nella pagina ‘risorse’ è possibile visualizzare l’elenco di tutte le risorse divise per tipologia e filtrarle per una certa Università cui queste sono * connesse; inoltre, è possibile accedere alla pagina dettaglio della risorsa
+* nella pagina dettaglio della risorsa è possibile visualizzarne tutti i dettagli, così come visualizzare le recensioni che sono state fatto e le domande * veloci postate dagli utenti, con relative risposte
+* nella pagina login è possibile inserire le proprie credenziali di accesso
+* nella pagina signup è possibile inserire dei propri dati e registrarsi al servizio
+* nella pagina dettaglio utente è possibile visualizzare i dettagli di un utente, in particolare la lista dei contenuti che questi ha caricato
+
+Utente loggato (tutte le funzionalità sopra menzionate ovviamente continuano a essere disponibili):
+* nella pagina risorsa è possibile salvare ogni risorsa tra i propri preferiti e accedere a una pagina che li mostra
+* nella pagina dettaglio risorsa è possibile aggiungere domande anonime, fornire risposte anonime alle domande
+* nella stessa pagina è possibile scrivere una recensione per la risorsa e, se si ha un’Università associata al proprio profilo, è possibile visualizzare * solo le recensioni fatte da utenti che frequentano la nostra stessa università
+* inoltre, se la risorsa è un contenuto, è possibile andare direttamente alla pagina dell’autore, nell’ottica di richiedere una collaborazione
+* inoltre, se la risorsa è un contenuto e noi siamo gli autori, è possibile modificarne i dettagli
+* nella pagina dettaglio utente, se l’utente siamo noi, è possibile modificare le nostre credenziali e visualizzare le nostre analytics
+
+### Come testare in ambiente di sviluppo
+È possibile testare il progetto in ambiente di sviluppo in due modi, con o senza l’utilizzo di Docker.
+
+Per testare utilizzando il setup Docker + Docker-Compose:
+effettuiamo la build delle immagini lanciano `~/docker-compose build` nella root directory del progetto 
+facciamo runnare i container con `~/docker-compose up`
+dovrebbe aprirsi automaticamente una tab del browser con l’applicazione; se questo non succede, l’applicazione di base runna in `localhost:3000/`
+
+Se non si dispone di docker è comunque possibile avviare l’app in development environment, ma ci sono più passi da fare:
+* si preparino due terminali aperti e posizioniamoci nella root directory del progetto in entrambi
+* backend:
+    * si prenda il primo e ci si sposti nella cartella backend (`cd backend`)
+* si installino le dipendenze con `npm install`
+* si lanci il server di backend in development environment con `npm run dev`
+* frontend:
+* adesso si vada sul secondo terminale e ci si sposti nella directory app (`cd app`)
+* si installino le dipendenze con `npm install`
+* si lanci il dummy server che gestisce il frontend con `npm start`
+* dovrebbe aprirsi automaticamente una tab del browser con l’applicazione; se questo non succede, l’applicazione di base runna in `localhost:3000/`
+* per lanciare il batch dei test che abbiamo eseguito, si vada in backend e si lanci `npm test`
+
 
 ## Sprint retrospective
 Una prima osservazione su cui tutto il gruppo concorda è che il nostro esperimento di aggiornare lo sprint backlog ogni tre giorni non ha portato i risultati che speravamo: la maggiore flessibilità è stata irrisoria rispetto alle maggiori difficoltà di gestione del tempo rimanente; inoltre, le variazioni degli estimates nelle burndown charts risulta poco indicativa del lavoro effettivamente svolto. Per tutti questi motivi, abbiamo stabilito che nel prossimo sprint ci atterremo a un’applicazione più rigorosa di scrum e tracceremo l’evoluzione degli estimates non più una volta ogni tre giorni, ma una volta al giorno.
