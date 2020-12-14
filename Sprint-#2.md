@@ -32,12 +32,8 @@ Considerati inoltre le inconsistenze che si sono create nel corso della preceden
 * ha permesso, sul lungo andare, di ottenere un codice più pulito e complessivamente di qualità migliore, grazie al continuo cross-checking e sano scambio di feedback che avevamo.
 
 
-### Testing
-Per quanto riguarda il testing abbiamo utilizzato Jest, come spiegato a lezione, e l’abbiamo integrata con la CI di Travis. Abbiamo scritto principalmente test nella forma di unit testing per le singole funzionalità che di volta in volta ci trovavamo a testare; la maggior parte di questi sono relativi alle funzionalità del database, in quanto volevamo essere certi di non avere inconsistenze in una componente così fondamentale dell’applicazione. I dati che andiamo a utilizzare nei test sono valori boundaries, che abbiamo derivato da test precedenti, garantendoci quindi di avere controllo sui dati da ottenere.
-
-Per quanto riguarda i test white box, questi sono stati scritti in ottica di quelle che sono le funzionalità presenti nell’applicazione al momento del deployment da consegnare per questa milestone del 25 novembre. Tutti questi sono basati su azioni che un utente reale può compiere in un browser durante un normale utilizzo dell’applicazione (con le dovute eccezioni nel caso di funzionalità non ancora del tutto implementate) e vanno a verificare il corretto funzionamento e interazioni tra le business logic del backend e del frontend.
-
-Il foglio di calcolo contenente i test cases è disponibile a [questo link](https://docs.google.com/spreadsheets/d/1CxF83CzOBNEM9Ys7kumlXBnd-onojzcZ8FbrxoXrynA)
+### Test cases
+Il Google Sheet in cui abbiamo inserito una descrizione dei test che abbiamo effettuato per il servizio è disponibile a questo link.
 
 ## Product backlog refinement (backlog grooming)
 Parlando del product backlog, la modifica più evidente risulta essere la nuova colonna che abbiamo inserito a sinistra della tabella. Questa serve per raggruppare le varie user stories in cluster, secondo i criteri e per i motivi che abbiamo già illustrato qui sopra quando abbiamo parlato della strategia di branching che abbiamo deciso di mettere alla prova in questo sprint.
