@@ -1,9 +1,10 @@
 ## Sprint goal
-Il nostro obiettivo per questo sprint era principalmente prendere confidenza con le tecnologie da impiegare mediante l’implementazione delle funzionalità core del servizio. In particolare ci siamo prefissati di terminare lo sprint con un MVP che permettesse di inserire la gestione basilare degli utenti e dell’autenticazione, oltre che la visualizzazione delle varie risorse del servizio.
+L'obiettivo che ci siamo prefissati in questo secondo sprint è riuscire a completare le funzionalità che avevamo listato quando in sede di stesura del product backlog. Una volta che lo sprint sarà terminato, desideriamo possedere un prodotto che, pur essendo ancora un MVP per via di una UI approssimativa, sia sostanzialmente completo e stabile nelle sue funzionalità core e di contorno e, nonostante conservi indubbiamente notevole margine di miglioramento, possa essere utilizzato nell'ambito per cui era stato inizialmente concepito.
 
 ## Sprint Planning
 ### Sprint backlog
-Il backlog del primo sprint s può trovare a [questo link al Google sheets](https://drive.google.com/file/d/1LJR3sjYrmAKZr6SoqEQ0CGh1glevayiI/view?usp=sharing)
+Analogamente a quanto fatto nel primo sprint report, alleghiamo qui un link drive allo sprint backlog che abbiamo impostato, compilato e corredato di burndown chart: [questo link al Google sheets](https://drive.google.com/file/d/1LJR3sjYrmAKZr6SoqEQ0CGh1glevayiI/view?usp=sharing)
+Si noti che questo Google Sheet contiene sia lo sprint backlog #1 sia lo sprint backlog #2; per visualizzare l'uno o l'altro sarà sufficiente selezionare il foglio corrispondente.
 
 ### Project Board
 La project board si puo trovare a [questo link](https://github.com/Pappol/UniBuk/projects/1)
