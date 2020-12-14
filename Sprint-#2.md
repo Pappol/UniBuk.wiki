@@ -1,5 +1,5 @@
 ## Sprint goal
-L'obiettivo che ci siamo prefissati in questo secondo sprint è riuscire a completare le funzionalità che avevamo listato quando in sede di stesura del product backlog. Una volta che lo sprint sarà terminato, desideriamo possedere un prodotto che, pur essendo ancora un MVP per via di una UI approssimativa, sia sostanzialmente completo e stabile nelle sue funzionalità core e di contorno e, nonostante conservi indubbiamente notevole margine di miglioramento, possa essere utilizzato nell'ambito per cui era stato inizialmente concepito.
+L'obiettivo che ci siamo prefissati in questo secondo sprint è riuscire a completare le funzionalità che avevamo listato in sede di stesura del product backlog. Una volta che lo sprint sarà terminato, desideriamo possedere un prodotto che, pur essendo ancora un MVP per via di una UI approssimativa, sia sostanzialmente completo e stabile nelle sue funzionalità core e di contorno e, nonostante conservi indubbiamente notevole margine di miglioramento, possa essere utilizzato nell'ambito per cui era stato inizialmente concepito.
 
 ## Sprint Planning
 ### Sprint backlog
