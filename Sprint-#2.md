@@ -48,9 +48,6 @@ Il risultato si vede soprattutto per quanto concerne lo sviluppo del frontend. A
 
 Per quando riguarda il completamente di tutte le user story e delle loro funzionalità previste, delle 16 user story che avremmo dovuto completare nel secondo sprint, non siamo riusciti a portare a termine 1 user story, in particolare la user story numero 3. Questa user story infatti richiedeva di fare di permettere a un certo utente di consigliare agli admin di aggiornare il collegamento di una risorsa a una certa università. L'implementazione di questa user story in particolare avrebbe richiesto una differenziazione di un utente normale da un utente di admin, il ché avrebbe richiesto l'aggiunta di login e interfaccia dedicata all'admin, con relativi check di sicurezza per questi metodi (sia UI che API). Questa implementazione avrebbe richiesto un grosso cambiamento dei modelli e delle API che non avevamo previsto all'inizio dello sprint.
 
-### API versioning
-Abbiamo voluto creare l'infrastruttura API con la possibilità di avere versione multiple delle API. Queste versioni sono accessibili modificando l'url della richiesta, ad esempio `example.com/v1/users` rispetto a `example.com/v2/users`, questo ci permette di dare agli utenti che utilizzano le nostre API, la sicurezza che le response non cambieranno funzionamento nel futuro. Questa infrastruttura non è stata comunque utilizzata in questi 2 sprint, dato che abbiamo prestabilito in anticipo il funzionamento dei metodi, e di conseguenza non siamo andati a modificarli, e una versione v2 sarebbe stata solo superflua.
-
 ## Demo #2
 L’applicazione è disponibile sulla piattaforma Heroku cliccando sul seguente [link](https://unibuk.herokuapp.com), nella sezione README della repository, o anche sulla wiki.
 
