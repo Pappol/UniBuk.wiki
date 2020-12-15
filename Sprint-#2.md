@@ -37,7 +37,16 @@ Considerate inoltre le inconsistenze che si sono create nel corso della preceden
 
 ### Test cases
 Il Google Sheet in cui abbiamo inserito la descrizione dei test che abbiamo effettuato per il servizio è disponibile a questo [link](https://docs.google.com/spreadsheets/d/1CxF83CzOBNEM9Ys7kumlXBnd-onojzcZ8FbrxoXrynA/edit)
+
 ## Backlog grooming
+Parlando del product backlog, la modifica più evidente risulta essere la nuova colonna che abbiamo inserito a sinistra della tabella. Questa serve per raggruppare le varie user stories in cluster, secondo i criteri e i motivi che abbiamo già illustrato qui sopra quando abbiamo parlato della strategia di branching che abbiamo deciso di adottare in questo sprint.
+
+Inoltre, a confronto di quanto già avevamo fatto durante la prima iterazione, abbiamo subito provveduto a fornire delle stime più realistiche per i vari task all'interno delle user stories, dal momento che stime che avevamo assegnato nella prima compilazione del product backlog erano fin troppo conservative.
+
+Il risultato si vede soprattutto per quanto concerne lo sviluppo del frontend. A differenza della prima iterazione, durante la quale l’apprendimento del framework ReactJS ha rallentato di molto i tempi di sviluppo e ci ha visti costretti ad aumentare le stime fatte inizialmente dei tempi di sviluppo UI, non abbiamo avuto sorprese notevoli in termini di stime residue. Si nota infatti dallo sprint backlog: non ci sono user story (o suddivisioni di user story) da cui si possa evincere un notevole divario rispetto ai tempi stimati.
+
+Per quando riguarda il completamente di tutte le user story e delle loro funzionalità previste, delle 16 user story che avremmo dovuto completare nel secondo sprint, non siamo riusciti a portare a termine 1 user story, in particolare la user story numero 3. Questa user story infatti richiedeva di fare di permettere a un certo utente di consigliare agli admin di aggiornare il collegamento di una risorsa a una certa università. L'implementazione di questa user story in particolare avrebbe richiesto una differenziazione di un utente normale da un utente di admin, il ché avrebbe richiesto l'aggiunta di login e interfaccia dedicata all'admin, con relativi check di sicurezza per questi metodi (sia UI che API). Questa implementazione avrebbe richiesto un grosso cambiamento dei modelli e delle API che non avevamo previsto all'inizio dello sprint.
+
 
 ## Demo #2
 L’applicazione è disponibile sulla piattaforma Heroku cliccando sul seguente [link](https://unibuk.herokuapp.com), nella sezione README della repository, o anche sulla wiki.
